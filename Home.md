@@ -14,8 +14,8 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 Luego de definir el modelo, se armó el prototipo físico del brazo robótico, y se identificaron sus articulaciones y grados de libertad:
 * Rotación de la base
-* Elevación de hombro
-* Movimiento de codo
+* Movimiento de brazo
+* Movimiento de antebrazo
 * Movimiento de muñeca
 * Rotación de muñeca
 
