@@ -8,7 +8,7 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 *Fecha*: 26/9/2025
 
-*Integrante/s*: Matias Lugarzo
+*Integrante/s*: Matias Lugarzo, Ian Forden y Marina Cuello.
 
 *Descripción*: Se avanzó en la investigación sobre el modelado del brazo robótico. Se identificó que para aplicar Cinemática Directa existen dos enfoques: el modelo geométrico y el modelo de Denavit–Hartenberg (DH), basado en matrices homogéneas. Dado que el brazo diseñado es de 5 grados de libertad, se optó por emplear el modelo DH para obtener la posición y orientación del efector final.
 
