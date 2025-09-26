@@ -4,6 +4,34 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 2
+
+*Fecha*: 26/9/2025
+
+*Integrante/s*: Matias Lugarzo
+
+*Descripción*: Se avanzó en la investigación sobre el modelado del brazo robótico. Se identificó que para aplicar Cinemática Directa existen dos enfoques: el modelo geométrico y el modelo de Denavit–Hartenberg (DH), basado en matrices homogéneas. Dado que el brazo diseñado es de 5 grados de libertad, se optó por emplear el modelo DH para obtener la posición y orientación del efector final.
+
+Luego de definir el modelo, se armó el prototipo físico del brazo robótico, y se identificaron sus articulaciones y grados de libertad:
+* Rotación de la base
+* Elevación de hombro
+* Movimiento de codo
+* Movimiento de muñeca
+* Rotación de muñeca
+
+Pasos a seguir:
+* Medir parámetros geométricos (Longitudes y Angulos)
+* Definir sistemas de coordenadas (Realizar esquema con el mismo) 
+* Armar la tabla DH y construir las matrices elementales
+
+Dudas:
+1. ¿El modelo DH debería utilizarse exclusivamente para describir el movimiento, y el modelo geométrico para implementar validaciones de seguridad (como prevención de colisiones), o basta con emplear únicamente el modelo DH?
+2. ¿Dónde ubicamos exactamente el sistema de referencia 0 (base)? ¿En el eje de giro del servo de la base o en el centro de la base de soporte?
+3. ¿Cómo definimos el sistema de referencia del efector final? ¿En el centro, en la punta, en la mordaza?
+4. ¿Qué rango angular real tiene cada servo en el montaje (no siempre son los 180° completos)?
+5. ¿Cómo reflejar esos límites en el modelo matemático?
+---
+
 ### Bitácora 1
 
 *Fecha*: 18/9/2025
@@ -32,7 +60,5 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
   - El largo del cable debería ser suficiente para que el brazo pueda realizar los movimientos sin enredarse. 
 
   - En cuanto a posibles picos de tensión por forcejeos de los servos, la fuente soporta 16A.
-
-
 
 ---
