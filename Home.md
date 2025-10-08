@@ -13,7 +13,7 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 En esta instancia se avanzó en el diseño del esquema de conexiones eléctricas entre el microcontrolador ESP32 y los componentes del brazo robótico.  
 El objetivo fue representar de forma clara y ordenada la arquitectura de conexión, considerando tanto los aspectos de alimentación como de control y sensado.  
 
-Se creó un esquema detallado en Proteus, donde se definieron las líneas de alimentación de 5 V y 3.3 V, la distribución de GND y la asignación de pines del ESP32 para cada elemento del sistema.  
+Se creó un esquema detallado en Proteus, donde se definieron las líneas de alimentación de 5 V, la distribución de GND y la asignación de pines del ESP32 para cada elemento del sistema.  
 El diseño incluye:  
 - Cinco servomotores SG90 conectados a pines PWM del ESP32 (GPIO 2, 4, 5, 18 y 19).  
 - Un potenciómetro vinculado al pin analógico GPIO 34, utilizado para el control de ángulo del servo activo.  
