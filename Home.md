@@ -4,6 +4,35 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 3
+
+*Fecha:* 7/10/2025  
+*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+
+*Descripción:*  
+En esta instancia se avanzó en el diseño del esquema de conexiones eléctricas entre el microcontrolador ESP32 y los componentes del brazo robótico.  
+El objetivo fue representar de forma clara y ordenada la arquitectura de conexión, considerando tanto los aspectos de alimentación como de control y sensado.  
+
+Se creó un esquema detallado en Proteus, donde se definieron las líneas de alimentación de 5 V y 3.3 V, la distribución de GND y la asignación de pines del ESP32 para cada elemento del sistema.  
+El diseño incluye:  
+- Cinco servomotores SG90 conectados a pines PWM del ESP32 (GPIO 2, 4, 5, 18 y 19).  
+- Un potenciómetro vinculado al pin analógico GPIO 34, utilizado para el control de ángulo del servo activo.  
+- Dos pulsadores externos conectados a los pines GPIO 12 y 14, para la selección de servo.  
+- Una pinera central de distribución de 5 V y GND que facilita el cableado limpio de los servos y mejora la organización del circuito.
+- Los servos y la ESP32 se alimentan desde una fuente externa de 5 V / 8 A. Ambos circuitos comparten un GND común para mantener una referencia estable.
+
+Este avance permitió dejar completamente definida la **arquitectura eléctrica del brazo robótico**, la cual servirá como base para el conexionado físico y la programación del firmware de control.
+
+Pasos a seguir:  
+- Realizar el conexionado físico según el esquema elaborado.  
+- Comenzar la programación de control de servos y lectura de potenciómetro.  
+- Verificar la estabilidad de la alimentación y las señales PWM en el montaje real.
+
+Se adjunta imagen del conexionado montado en Proteus.
+<img width="1316" height="703" alt="image" src="https://github.com/user-attachments/assets/b37e118c-e1e0-4980-9e1a-7671128c3313" />
+
+---
+
 ### Bitácora 2
 
 *Fecha*: 26/9/2025
