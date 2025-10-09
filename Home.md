@@ -4,6 +4,33 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 4
+
+*Fecha:* 9/10/2025  
+*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+
+*Descripción:*  
+En el día de la fecha se asistió a la clase práctica de la materia y se realizaron una serie de consultas.
+Entre ellas, se obtuvo la siguiente información:
+
+- Se debe modificar el gráfico planteado para los ejes de cada servo para que el eje de rotación de cada uno de ellos sea sobre el eje Z. 
+
+- Es importante recordar que las traslaciones del eje de un servo sobre el anterior. La medida de los eslabones serán consideradas como distancias entre ejes y las mismas deben ser descompuestas sobre sus ejes correspondiente. 
+
+- Se debe identificar a un plano z = 0 que sera el piso o superficie, y dentro del sistema anticolisiones se deberá verificar que la posición de x esfera contra ese plano no debe ser menor a su radio (particularmente, la esfera de la pinza). 
+
+- El uso de servos implica la necesidad de mapear los ángulos con ancchos de pulso. Debido que para este proyecto se cuenta con servos genéricos, que difieren entre sí, surge la posibilidad de mapear cada uno de los servos (y no poder realizar un mapeo general). Se debe investigar qué tanto difieren entre sí y que tanto vale la pena realizar este mapeo individual. 
+
+- Se debe recordar que el movimiento de los servos mediante el potenciómetro comenzará a activarse/detectarse una vez que la perilla del potenciómetro se "sincronice" con el ángulo actual del servo activo.
+
+- Por sugerencia del docente a cargo, se recomendó en vez de determinar qué pares de esferas son probables a colisionar, determinar **pares de eslabones** con probabilidad para colisionar; a partir de ahi, se realizará el computo necesario para detectar si hubo o no colisión.
+
+Pasos a seguir:
+
+- Realizar los cambios al sistema de anticolisiones propuestos, asi ya se puede contar con las matrices de transformación correspondientes.
+
+- Conectar un potenciómetro y un servo con el MCU para familiarizarse con las medidas que el primero brinda. 
+
 ### Bitácora 3
 
 *Fecha:* 7/10/2025  
