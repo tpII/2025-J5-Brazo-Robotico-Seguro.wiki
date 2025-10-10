@@ -4,6 +4,65 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 5
+
+*Fecha:* 10/10/2025  
+*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+
+*Descripción:*  
+
+El grupo se reunió en forma presencial para probar el conexionado propuesto previamente, representado utilizando el software Proteus.
+Los dispositivos/elementos que se probaron conectar fueron los siguientes:
+
+- Potenciómetro
+
+- Servo
+
+- ESP32
+
+Conclusiones obtenidas:
+
+- Hubo exito en el mapeo de la señal analógica brindada por el potenciómetro con el ángulo que, en teoria, debería representar.
+
+- La experiencia en cuanto a la manipulación del potenciómetro no fue del todo buena en cuanto a comodidad, se plantea la posibilidad (dependiendo del presupuesto) de adquirir otro con conexionado más sencillo (ó cómodo). 
+
+- En un primer caso, se conectó solamente la ESP32 con el potenciómetro para analizar qué mediciones daba; las salidas fueron correctas, y no hubo ruido en la señal. 
+
+- En un segundo caso, se conectó un servo, el potenciómetro y la esp32: en este caso, el servo era alimentado por la fuente externa mientras que el potenciómetro era alimentado por la esp32 y esta última por el cable micro-usb. 
+
+  Este caso, dio como resultado lo siguiente: uno de los servos no funciona (el mismo fue marcado con cinta aisladora para mostrarle al docente a cargo del proyecto).
+
+  Cuando se eligió un servo funcional, se testeó la comunicación entre los 3 dispositivos y nos dió dos conclusiones muy importantes:
+
+   - Existe mucho ruido en la señal del potenciómetro una vez que los 3 dispositivos se encuentran conectados a la vez.
+  
+   - (Esperable) Si bien el datasheet del servo indica un determinado ancho de pulso para un determinado ángulo, debido a que los mismos son genéricos, se vió que no necesariamente el máximo de ancho de pulso indicado en la documentación equivale al máximo angulo que puede moverse el servo.
+
+     Esto se predijo anteriormente, y surge ahora la posibilidad de tener que testear cual es el máximo de cada uno de los servos con los que se cuenta para que todos puedan moverse en su totalidad. 
+
+- En un tercer caso, se utilizó un codigo en el cual incluian filtros sencillos que lograban minimizar el ruido del servo de manera considerable, procesando las señales de salida del potenciómetro.
+
+  Este código, se pudo probar poco debido a que hubo un problema desconocido que resultó en el sobrecalentamiento de los cables de la fuente provista por la cátedra. La tira de pines que era utilizada para alimentar y sincronizar el GND de todos los dispositivo quedó inutilizable. No se pudieron seguir con las pruebas.
+
+  En cuanto al sobrecalentamiento de los cables, se estima que pudo haber sido por alguna de las siguientes razones:
+
+    - soldadura de los cables directos de la fuente al protoboard.
+
+    - puede haber ocurrido que, debido a la cercania de los pines soldados de la protoboard + algun cable utilizado para conectar alguno de los dispositivos no quedó bien ajustado haya producido algun tipo de sobrecalentamiento.
+
+    - por últiomo, se sospecha de la posibilidad de que el servo haya sobre exigido a la fuente. 
+    
+Pasos a seguir
+
+* Utilizar otra protoboard, más sencilla como las utilizadas en los circuitos comunes con MCUs.
+
+* Volver a probar, una vez solucionado el tema de la alimentación, el código con los filtros de la señal del potencíometro.
+
+* Aislar los cables sobrecalentados de la fuente. Utilizar otros cables ó ver la posibilidad de utilizar una batería portátil. 
+
+
+---
+
 ### Bitácora 4
 
 *Fecha:* 9/10/2025  
@@ -30,6 +89,8 @@ Pasos a seguir:
 - Realizar los cambios al sistema de anticolisiones propuestos, asi ya se puede contar con las matrices de transformación correspondientes.
 
 - Conectar un potenciómetro y un servo con el MCU para familiarizarse con las medidas que el primero brinda. 
+
+---
 
 ### Bitácora 3
 
