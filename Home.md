@@ -48,9 +48,9 @@ Conclusiones obtenidas:
 
     - soldadura de los cables directos de la fuente al protoboard.
 
-    - puede haber ocurrido que, debido a la cercania de los pines soldados de la protoboard + algun cable utilizado para conectar alguno de los dispositivos no quedó bien ajustado haya producido algun tipo de sobrecalentamiento.
+    - puede haber ocurrido que, debido a la cercania de los pines soldados de la protoboard + algun cable utilizado para conectar alguno de los dispositivos no quedó bien ajustado haya producido algún tipo de sobrecalentamiento.
 
-    - por últiomo, se sospecha de la posibilidad de que el servo haya sobre exigido a la fuente. 
+    - por último, se sospecha de la posibilidad de que el servo haya sobre exigido a la fuente. 
     
 Pasos a seguir
 
