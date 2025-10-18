@@ -4,6 +4,48 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 6
+
+*Fecha:* 18/10/2025  
+*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+
+*Descripción:*  
+
+En esta ocasión se realizó el mapeo de los límites de los servomotores, utilizando un código de prueba diseñado para determinar los valores de pulso mínimos y máximos (en microsegundos) que corresponden a los ángulos de 0° y 180° de cada servo.
+
+La prueba fue satisfactoria, logrando obtener el mapeo correcto en cuatro de los cinco servos disponibles. Durante el procedimiento se detectó que uno de los servos se encontraba defectuoso y no respondió a los pulsos aplicados.
+
+Si bien el mapeo permitió identificar los rangos operativos de cada servo, surgió una problemática relacionada con el eje de referencia angular: al establecer un ángulo de referencia global de 0°, se observó que el ángulo físico real no coincide entre los servos, es decir, cada uno posee un desplazamiento inicial diferente respecto al eje común.
+Por lo tanto, el siguiente paso será analizar cómo compensar estas diferencias mediante ajustes de offset o calibración individual por servo, de modo que todos compartan un mismo cero angular de referencia.
+
+Resultados obtenidos:
+
+- Servo Nº 1
+
+  - SERVO_MIN_US = 400 → 0° (posición real ≈ 315°)
+
+  - SERVO_MAX_US = 2600 → 180° (posición real ≈ 135°)
+
+- Servo Nº 2
+
+  - SERVO_MIN_US = 400 → 0° (posición real ≈ 45°)
+
+  - SERVO_MAX_US = 2600 → 180° (posición real ≈ 225°)
+
+- Servo Nº 3
+
+  - SERVO_MIN_US = 500 → 0° (posición real ≈ 0°)
+
+  - SERVO_MAX_US = 2600 → 180° (posición real ≈ 180°)
+
+- Servo Nº 4
+
+  - SERVO_MIN_US = 400 → 0° (posición real ≈ 90°)
+
+  - SERVO_MAX_US = 2200 → 180° (posición real ≈ 270°)
+
+- Servo Nº 5: No funcional.
+
 ### Bitácora 5
 
 *Fecha:* 10/10/2025  
