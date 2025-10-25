@@ -4,6 +4,62 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 7
+
+*Fecha*: 25/10/2025
+*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+
+#### *Descripción:*  
+
+En el día de la fecha los integrantes del grupo se reunieron presencialmente para realizar la primera prueba integral de todos los componentes que conforman el sistema:
+
+- 5 servos
+- 2 pulsadores
+- 1 potenciómetro
+- esp32
+- tira de pines (reacondicionada)
+
+En principio, para mayor comodidad, se utilizó una protoboard donde allí se conectaron los dos pulsadores + la alimentación (vin) y GND de la esp32. Por otro lado, los servos se conectaron a la tira de pines reacondicionada y luego los pines correspondientes a la esp32.
+
+En la primera prueba se observó una gran presencia de ruido eléctrico entre todos los servos. Se optó, en primera instancia, cambiar los pines seleccionados para los servos en la esp32. Si bien hubo cambios, no fueron sustanciales.
+
+Los cambios realizados fueron:
+
+- Servo Nro 1 -> GPIO26 
+- Servo Nro 2 -> GPIO19 
+- Servo Nro 3 -> GPIO25 
+- Servo Nro 4 -> GPIO18 
+- Servo Nro 5 -> GPIO23
+
+La mejora sustancial ocurrió cuando decidimos intercalar la conexión de los servos en la tira de pines: observamos que al hacer esto, el ruido entre servos disminuyó considerablemente. 
+
+Otra cosa que se observo fue que existen pines que poseen que directamente no funcionan cuya razón se desconoce.
+En conclusión, la mejor configuración para tener un comportamiento aceptable de los servos consiste en intercalar la conexión de los servos en la tira de pines; pero si se hace esto, existe un servo que no funciona debido a los pines restantes que
+
+- O adicionan ruido eléctrico excesivo.
+
+- O no funcionan.
+
+[Video de la prueba integral](https://www.youtube.com/watch?v=pcxWtYQdcBc)
+
+Es por esto, que se sugirió al profesor a cargo:
+
+- Avanzar con el proyecto, diseñando el sistema anticolisiones y la representación 3d con un grado menos de libertad, y asignarle dicho "servo que no funciona" a la muñeca del brazo robótico.
+
+- Solicitar al docente que se extienda la tira de pines, con la necesidad de entregar la fuente y soldar (nuevamente).
+
+
+#### *Siguientes pasos:*  
+
+- Construir la matriz de colisiones
+
+- Construir el algoritmo encargado de realizar la detección de colisiones
+
+- Comenzar con el diseño de la interfaz web, averiguar cómo se debe levantar una página web desde la ESP32, etc...
+
+---
+
+
 ### Bitácora 6
 
 *Fecha:* 18/10/2025  
@@ -45,6 +101,9 @@ Resultados obtenidos:
   - SERVO_MAX_US = 2200 → 180° (posición real ≈ 270°)
 
 - Servo Nº 5: No funcional.
+
+---
+
 
 ### Bitácora 5
 
