@@ -4,6 +4,31 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 8
+
+*Fecha*: 1/11/2025
+*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+
+#### *Descripción:*  
+
+En el día de la fecha los integrantes del grupo se reunieron presencialmente para implementar, en Python, una maqueta del modelo de colisiones que luego debería ser implementado en C.
+
+En primer lugar, se priorizó el entendimiento y la visualización de la simulación, para la verificación del funcionamiento correcto del sistema de colisiones.
+
+Se comenzó definiendo una pequeña cantidad de esferas y eslabones. Luego, se le aplicaron rotaciones sobre los eslabones para luego, en cada iteración, medir distancias entre esferas y analizar si los cálculos y verificaciones eran correctos.
+
+En el apartado gráfico de la simulación, cuando dos esferas poseen una distancia entre ellas (entre sus centros) menor o igual al umbral de seguridad, ambas se colocan en ROJO. Por otro lado, para las juntas de los eslabones se los grafico con esferas separadas por una línea interlineada. 
+
+Una vez definida las principales funciones del sistema, se procedió a modularizar en archivos separados, separando en cada uno de ellos los métodos cuya responsabilidad es compartida (archivo de configuración, archivo relacionado al algebra lineal, archivo relacionado a la visualización, etc..)
+
+Por último, se adicionó la función que comprueba, antes de realizar un movimiento, si el ángulo próximo sobrepasará los límites físicos propios de cada servo.
+
+[Video de simulación de sistema de anticolisión](https://youtu.be/7zHoijEd5OM)
+
+#### *Siguientes pasos:*
+
+- Adicionar las matrices de transformación definidas en el Informe de Avance.
+
 ### Bitácora 7
 
 *Fecha*: 25/10/2025
