@@ -7,7 +7,7 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 ### Bitácora 8
 
 *Fecha*: 1/11/2025
-*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+*Integrante/s:* Matías Lugarzo, Ian Forden Jones y Marina Cuello.  
 
 #### *Descripción:*  
 
@@ -32,7 +32,7 @@ Por último, se adicionó la función que comprueba, antes de realizar un movimi
 ### Bitácora 7
 
 *Fecha*: 25/10/2025
-*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+*Integrante/s:* Matías Lugarzo, Ian Forden Jones y Marina Cuello.  
 
 #### *Descripción:*  
 
@@ -88,7 +88,7 @@ Es por esto, que se sugirió al profesor a cargo:
 ### Bitácora 6
 
 *Fecha:* 18/10/2025  
-*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+*Integrante/s:* Matías Lugarzo, Ian Forden Jones y Marina Cuello.  
 
 *Descripción:*  
 
@@ -133,7 +133,7 @@ Resultados obtenidos:
 ### Bitácora 5
 
 *Fecha:* 10/10/2025  
-*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+*Integrante/s:* Matías Lugarzo, Ian Forden Jones y Marina Cuello.  
 
 *Descripción:*  
 
@@ -192,7 +192,7 @@ Pasos a seguir
 ### Bitácora 4
 
 *Fecha:* 9/10/2025  
-*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+*Integrante/s:* Matías Lugarzo, Ian Forden Jones y Marina Cuello.  
 
 *Descripción:*  
 En el día de la fecha se asistió a la clase práctica de la materia y se realizaron una serie de consultas.
@@ -221,7 +221,7 @@ Pasos a seguir:
 ### Bitácora 3
 
 *Fecha:* 7/10/2025  
-*Integrante/s:* Matías Lugarzo, Ian Forden y Marina Cuello.  
+*Integrante/s:* Matías Lugarzo, Ian Forden Jones y Marina Cuello.  
 
 *Descripción:*  
 En esta instancia se avanzó en el diseño del esquema de conexiones eléctricas entre el microcontrolador ESP32 y los componentes del brazo robótico.  
@@ -251,7 +251,7 @@ Se adjunta imagen del conexionado montado en Proteus.
 
 *Fecha*: 26/9/2025
 
-*Integrante/s*: Matias Lugarzo, Ian Forden y Marina Cuello.
+*Integrante/s*: Matias Lugarzo, Ian Forden Jones y Marina Cuello.
 
 *Descripción*: Se avanzó en la investigación sobre el modelado del brazo robótico. Se identificó que para aplicar Cinemática Directa existen dos enfoques: el modelo geométrico y el modelo de Denavit–Hartenberg (DH), basado en matrices homogéneas. Dado que el brazo diseñado es de 5 grados de libertad, se optó por emplear el modelo DH para obtener la posición y orientación del efector final.
 
@@ -279,7 +279,7 @@ Dudas:
 
 *Fecha*: 18/9/2025
 
-*Integrante/s*: Matias Lugarzo, Ian Forden y Marina Cuello.
+*Integrante/s*: Matias Lugarzo, Ian Forden Jones y Marina Cuello.
 
 *Descripción*
 
