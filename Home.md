@@ -29,6 +29,8 @@ Por último, se adicionó la función que comprueba, antes de realizar un movimi
 
 - Adicionar las matrices de transformación definidas en el Informe de Avance.
 
+---
+
 ### Bitácora 7
 
 *Fecha*: 25/10/2025
