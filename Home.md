@@ -4,6 +4,27 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 12
+
+*Fecha*: 29/11/2025
+Integrante/s: Matías Lugarzo, Ian Forden Jones y Marina Cuello.
+
+Descripción:
+
+Durante esta jornada se realizaron mejoras significativas en el montaje y funcionamiento del brazo robótico. En primer lugar, se incorporó la protoboard para la distribución de la alimentación de 5V, reemplazando la tira de pines utilizada anteriormente. Este cambio permitió reducir notablemente el ruido eléctrico y mejorar la estabilidad general del sistema, especialmente durante el movimiento simultáneo de varios servomotores.
+
+Gracias a esta mejora en la calidad de la alimentación, el comportamiento del brazo se volvió mucho más predecible y confiable, permitiendo avanzar con nuevas funcionalidades. Entre ellas, se implementó la función de “Home”, que posiciona cada servo en una configuración inicial segura y estandarizada al encender el sistema. Adicionalmente, se ajustaron configuraciones particulares para cada servo, incluyendo:
+
+* Mapeos de ángulos propios según la calibración real de cada actuador.
+
+* Adaptación de los valores mínimos y máximos de pulso según el comportamiento observado en pruebas.
+
+Con estos ajustes, el brazo comenzó a responder de manera más precisa y consistente, lo que permitió realizar una nueva prueba completa del sistema.
+
+Se adjunta a continuación un video de demostración del funcionamiento actual del brazo robótico:
+
+[Video de demostración del funcionamiento](https://youtu.be/7zHoijEd5OM)
+
 ### Bitácora 11
 
 *Fecha*: 22/11/2025
