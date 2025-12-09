@@ -4,6 +4,31 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 11
+
+*Fecha*: 22/11/2025
+*Integrante/s*: Matías Lugarzo, Ian Forden Jones y Marina Cuello.
+
+#### *Descripción:*
+
+En la fecha de hoy se realizó el primer intento de prueba del sistema completo conectando el firmware, la interfaz web y el brazo robótico físico. El objetivo era verificar el funcionamiento conjunto del control de servos, la lectura del potenciómetro y la detección de colisiones, ahora sobre el hardware real.
+
+Sin embargo, durante las pruebas se detectaron problemas significativos de ruido eléctrico, ocasionados por la forma en que se estaba distribuyendo la alimentación a los servomotores. La fuente de 5V estaba conectada mediante una tira de pines, la cual no era adecuada para soportar las variaciones de corriente generadas por los servos. Esto produjo inestabilidad en las señales, movimientos erráticos y fallas intermitentes en el control.
+
+Luego de analizar las causas del problema, se concluyó que la solución más efectiva consiste en trasladar toda la distribución de 5V a una protoboard, permitiendo:
+
+* una mejor organización y contacto de las líneas de alimentación,
+
+* reducción significativa del ruido,
+
+* conexiones más firmes para cada servo,
+
+* y un manejo más cómodo y seguro de los cables.
+
+Este cambio también permitirá separar físicamente la alimentación del ESP32 del circuito de potencia, disminuyendo interferencias y mejorando la estabilidad general del sistema.
+
+Con esta reestructuración se espera poder avanzar hacia una prueba funcional completa del brazo en la siguiente etapa.
+
 ### Bitácora 10
 
 *Fecha*: 18/11/2025
