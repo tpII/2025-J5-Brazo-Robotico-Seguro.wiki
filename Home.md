@@ -4,6 +4,23 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 10
+
+*Fecha*: 18/11/2025
+*Integrante/s*: Matías Lugarzo, Ian Forden Jones y Marina Cuello.
+
+#### *Descripción:*
+
+En la jornada de hoy el grupo trabajó en la implementación del servidor web que permite visualizar y consultar en tiempo real la información generada por el módulo de cinemática y colisiones. Este avance hizo posible modelar las esferas del brazo robótico directamente desde el navegador, utilizando los datos JSON enviados por el ESP32.
+
+Se desarrollaron y ajustaron las vistas necesarias para representar gráficamente los eslabones y las esferas correspondientes a cada uno de ellos, verificando que las posiciones globales coincidieran con los resultados obtenidos en la simulación de Python. También se realizaron varias mejoras visuales, como la organización de la escena, la escala del modelo y la representación del estado de colisión.
+
+Además, se incorporó una interfaz de control web, la cual permite observar en tiempo real los ángulos actuales, el servo seleccionado y el estado del sistema. Esta interfaz sienta las bases para integrar posteriormente comandos remotos para el control del brazo.
+
+Con estas herramientas, se logró establecer un puente entre el firmware del ESP32 y una visualización accesible desde cualquier navegador, facilitando las pruebas sin necesidad de operar directamente el hardware.
+
+El próximo paso consiste en conectar el brazo robótico físico y validar el funcionamiento completo del sistema, verificando que la detección de colisiones, la cinemática y el control de servos se comporten correctamente en condiciones reales de operación.
+
 ### Bitácora 9
 
 *Fecha*: 8/11/2025
