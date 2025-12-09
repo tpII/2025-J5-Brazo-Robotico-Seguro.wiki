@@ -4,6 +4,25 @@ En esta página se cargarán las bitácoras correspondientes al proyecto J5-Braz
 
 # Bitácoras
 
+### Bitácora 9
+
+*Fecha*: 8/11/2025
+*Integrante/s*: Matías Lugarzo, Ian Forden Jones y Marina Cuello.
+
+#### *Descripción:*  
+
+En el día de la fecha los integrantes del grupo se reunieron para trabajar en la transcripción completa del modelo de cinemática y colisiones, originalmente desarrollado en Python, hacia una implementación íntegramente en lenguaje C.
+
+El objetivo principal de la jornada fue asegurar que todas las funciones y estructuras utilizadas en la simulación —matrices de transformación, cálculos de esferas, detección de colisiones y manejo de vectores— pudieran replicarse correctamente en C, teniendo en cuenta las restricciones propias del lenguaje, tales como el manejo manual de memoria y la ausencia de librerías matemáticas de alto nivel.
+
+Durante el encuentro se revisó cada módulo del simulador original (configuración, álgebra lineal, cinemática y utilidades), reescribiendo su lógica y verificando que los resultados numéricos coincidieran con los obtenidos previamente en Python. Se realizaron diversas pruebas utilizando ángulos fijos y configuraciones controladas, con el fin de validar la correspondencia entre ambas implementaciones.
+
+Finalmente, se alcanzó el objetivo previsto: la migración completa del sistema desde Python a C quedó finalizada, permitiendo integrar el modelo matemático al firmware del ESP32.
+
+#### *Siguientes pasos:*
+
+- Implementar una visualización a través de un servidor web, de manera tal que pueda observarse la pose del brazo en tiempo real y validar el funcionamiento del sistema antes de conectarlo al brazo físico.
+
 ### Bitácora 8
 
 *Fecha*: 1/11/2025
