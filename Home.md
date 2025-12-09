@@ -23,7 +23,7 @@ Con estos ajustes, el brazo comenzó a responder de manera más precisa y consis
 
 Se adjunta a continuación un video de demostración del funcionamiento actual del brazo robótico:
 
-[Video de demostración del funcionamiento](https://youtu.be/7zHoijEd5OM)
+[Video de demostración del funcionamiento](https://youtube.com/shorts/Rjk3TDZbhnE?si=yH-3rNW-NazGesKL)
 
 ### Bitácora 11
 
